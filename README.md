@@ -11,7 +11,7 @@ An interactive map of Nepal featuring all 7 provinces.
 ## Technologies Used
 - HTML5
 - CSS3
-- JavaScript
+
 
 ## How to Use
 1. Open `index.html`.
